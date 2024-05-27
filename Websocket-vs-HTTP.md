@@ -49,3 +49,20 @@ WebSocket and HTTP are both protocols used for communication between a client an
 ### Comparison Summary
 
 ![image](https://github.com/Siam777/basic-websocket/assets/48563560/0267fce8-0c9f-4b73-a9c1-3b45fa3fad3b)
+
+### Choosing Between HTTP and WebSocket
+
+* **Use HTTP:**
+
+  * For typical web page and resource requests.
+  * For RESTful APIs where each interaction is independent and does not require real-time updates.
+  * When simplicity and wide compatibility are important.
+
+* **Use WebSocket:**
+
+  * For applications requiring real-time, bi-directional communication with low latency.
+  * For scenarios involving frequent updates or streaming data, such as chat applications, online gaming, and live data feeds.
+  * When you need a persistent connection to reduce overhead and latency.
+
+
+In essence, HTTP is well-suited for traditional web interactions and RESTful services, while WebSocket is designed for real-time, interactive applications that benefit from persistent connections and low latency.

@@ -1,6 +1,6 @@
 A WebSocket frame is the basic unit of communication in the WebSocket protocol, encapsulating the data being transmitted between the client and the server. The frame structure is designed to be lightweight and efficient, making it suitable for real-time applications. Here’s a detailed breakdown of a WebSocket frame:
 
-### WebSocket Frame Structure
+## WebSocket Frame Structure
 **A WebSocket frame consists of the following components:**
 
 * **FIN (1 bit)**: Indicates if this is the final fragment in a message. If 1, this frame is the final fragment. If 0, more frames will follow.

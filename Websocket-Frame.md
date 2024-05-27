@@ -32,7 +32,22 @@ Here’s an example of a WebSocket frame in hexadecimal format:
 
 ![image](https://github.com/Siam777/basic-websocket/assets/48563560/a85cc064-5075-4162-b63e-49fcbe871bb4)
 
+* Binary of 81: **10000001**
+* Binary of 85: **10000101**
+
 ![image](https://github.com/Siam777/basic-websocket/assets/48563560/23334ed6-fbef-4349-ab91-4ec9705d9d8a)
 
+To unmask the payload, XOR each byte of the masked data with the corresponding byte of the masking key, repeating the key as necessary.
 
+## WebSocket Frame Operations
+* **Fragmentation**: Large messages can be broken into smaller frames, with the first frame indicating the start, intermediate frames indicating 
+    continuation, and the final frame indicating the end of the message.
+* **Control Frames**: Used for control purposes (e.g., connection close, ping, pong). These frames can be interjected between data frames.
+* **Masking**: Payload data sent from the client to the server must be masked to prevent certain types of attacks. The server un-masks the data using the masking key.
+
+## Key Points
+
+  * **Efficiency**: Small frame headers make WebSocket frames more efficient compared to HTTP headers.
+  * **Flexibility**: Supports both text and binary data, making it versatile for various applications.
+  * **Real-Time Communication**: Suitable for applications requiring real-time data exchange due to its full-duplex nature and low latency.
 
